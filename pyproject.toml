@@ -1,0 +1,10 @@
+[project]
+name = 'procwatch-cli'
+version = '0.1.0'
+description = 'PID file watcher that restarts a command when the tracked process disappears.'
+authors = [{ name = 'wmq3' }]
+requires-python = '>=3.10'
+dependencies = []
+
+[project.scripts]
+procwatch = 'procwatch:main'
